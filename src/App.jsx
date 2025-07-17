@@ -9,6 +9,9 @@ function App() {
   return (
     <>
       <Home />
+
+
+      <h1>hello</h1>
     </>
   )
 }
