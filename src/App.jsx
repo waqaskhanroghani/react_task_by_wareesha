@@ -11,7 +11,7 @@ function App() {
       <Home />
 
 
-      <h1>hello</h1>
+  
     </>
   )
 }
