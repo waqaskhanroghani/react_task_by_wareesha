@@ -11,7 +11,7 @@ function App() {
       <Home />
 
 
-  
+    <p>Bircube</p>
     </>
   )
 }
