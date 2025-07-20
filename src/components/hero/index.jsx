@@ -1,11 +1,11 @@
-
-
+import HeroContent from "../HeroContent"
+import Decore from "../Decore"
+import  "./style.css"
 
 
 function Hero() {
     return (
-        <div id="Hero">
-            <Nevbar />
+        <div className="Hero">
             <HeroContent />
             <Decore />
         </div>

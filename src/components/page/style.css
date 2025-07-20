@@ -1,0 +1,8 @@
+#flex-container {
+  width: 1440;
+  height: 4774;
+  angle: 0 deg;
+  opacity: 1;
+  background: white;
+  display: flex;
+}
