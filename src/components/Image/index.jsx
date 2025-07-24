@@ -5,8 +5,8 @@ import "./style.css"
 function Image() {
     return (
         <div id="Image">
-            <Plane/>
             <img alt="image hero section" src={image} />
+            <Plane/>
         </div>
     )
 }

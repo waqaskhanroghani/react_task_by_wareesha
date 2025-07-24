@@ -3,8 +3,8 @@ import "./style.css"
 
 function Page() {
     return (
-        <div id="flex-container">         
-                <Nevbar/>
+        <div id="flex-container">
+            <Nevbar />
         </div>
     )
 }

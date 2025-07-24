@@ -1,16 +1,10 @@
+// import img from "../../assets/plane.png"
 import "./style.css"
 
 function Plane() {
     return (
         <div className="plane">
-            <div className="group">
-                <div className="vector">
-                    <div className="glass">
-                    </div>
-                </div>
-                <div className="groupchild">
-                </div>
-            </div>
+            {/* <img src={img}/> */}
         </div>
         
     )

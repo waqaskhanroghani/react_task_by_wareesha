@@ -1,8 +1,9 @@
+
 import "./style.css"
 
 function Decore() {
     return (
-        <div className="Decore">
+        <div className="Decore">     
         </div>
     )
 

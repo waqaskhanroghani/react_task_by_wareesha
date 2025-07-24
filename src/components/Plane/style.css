@@ -1,48 +1,11 @@
 .plane {
-    width: 137.29419758762032;
-    height: 95.23176080542638;
+    width: 100px;
+    height: 100px;
     angle: 31.84 deg;
     opacity: 1;
-    top: 161px;
-    left: 698px;
-
 }
 
-.group {
-    width: 128.04231303393559;
-    height: 69.56104703230217;
-    angle: 43.89 deg;
-    opacity: 1;
-    top: 161px;
-    left: 722.36px;
-}
-
-.vector {
-    width: 110.22849226884493;
-    height: 14.15794291830007;
-    angle: 32.19 deg;
-    opacity: 1;
-    top: 204.13px;
-    left: 736.35px;
-    background: #E1E6E9;
-}
-
-.glass {
-    width: 59.14077551235908;
-    height: 15.83149608438351;
-    angle: 44.04 deg;
-    opacity: 1;
-    top: 210.09px;
-    left: 762.26px;
-    background: #3A556A;
-}
-
-.groupchild {
-    width: 70.221288621688;
-    height: 19.24586852737348;
-    angle: 32.39 deg;
-    opacity: 1;
-    top: 228.05px;
-    left: 751.66px;
-    background: #029BC5;
+#Image{
+    width: 50px;
+    height: 50px;
 }
