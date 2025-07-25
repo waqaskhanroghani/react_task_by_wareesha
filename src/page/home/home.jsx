@@ -13,7 +13,17 @@ import Category from "../../components/category"
 import Active from "../../components/active"
 import Categoryy from "../../components/part"
 import Portion from "../../components/portion"
-
+import Destination from "../../components/Destination"
+import Outer from "../../components/outer"
+import Inner from "../../components/inner"
+import Div from "../../components/div"
+import Divs from "../../components/divs"
+import Divss from "../../components/divss"
+import Design from "../../components/Design"
+import Card from "../../components/card"
+import Cards from "../../components/cards"
+import Cardss from "../../components/cardss"
+import Trip from "../../components/trip"
 
 function Home()
 {
@@ -22,6 +32,8 @@ function Home()
         <Nevbar/>
         <Hero/>
         <Services/>
+        <Destination/>
+        <Trip/>
         </>
     )
 }

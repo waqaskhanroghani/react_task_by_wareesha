@@ -3,7 +3,7 @@ import imgset from "../../assets/Group 49.png"
 
 function Portion() {
     return (
-        <div className="Category">
+        <div className="Portion">
             <div className="group">
                 <img src={imgset} />
             </div>
