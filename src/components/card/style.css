@@ -9,10 +9,29 @@
     justify-content: center;
 }
 
-.Card img{
-    width: 10px;
-    height: 10px;
+.Card img {
+    width: 14px;
+    height: 14px;
     margin-top: 60px;
-    
+
 }
 
+h7 {
+    font-family: Poppins;
+    font-weight: 400;
+    line-height: 125%;
+    letter-spacing: 0%;
+    font-size: 13px;
+    margin-top: 45px;
+    margin-left: 10px;
+}
+
+h8 {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 13px;
+    margin-top: 15px;
+    margin-left: -100px;
+    letter-spacing: 0%;
+
+}

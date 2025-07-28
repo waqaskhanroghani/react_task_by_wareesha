@@ -1,4 +1,5 @@
 import "./style.css"
+import img from "../../assets/Play button.png"
 
 function Desc() {
     return (
@@ -9,11 +10,10 @@ function Desc() {
                 sportsmen it engrossed listening. Park gate <br />sell they west hard for the.</p>
         <div className="CTA">
             <a href="#" className="cta-button">Find out more</a>
-            <a href="#" className="play-demo"></a>
-            <button className="play-demo-btn">
-                <span className="play-icon">▶</span>
+            <a href="#" className="play-demo">
+                <img src={img}/>
                 <span className="btn-text">PlayDemo</span>
-            </button>
+            </a>
         </div>
         </div>
     )

@@ -1,9 +1,10 @@
 .Hero {
-    width: 1900;
+    width: 1100;
     height: 550px;
     opacity: 1;
     top: -149px;
     left: -420px;
     display: flex;
     flex-direction: row-reverse;
+    margin-right: 30px;
 }

@@ -1,15 +1,16 @@
 .Div {
     width: 210px;
     height: 300px;
-    margin-top: 50px;
     opacity: 1;
+    margin-top: 50px;
     top: 1774px;
-    left: 173px;
-
+    left: 898px;
+    
+   
 }
 
 .Div img{
     width: 210px;
     height: 230px;
-    border-radius: 20px; 
+    border-radius: 20px;
 }

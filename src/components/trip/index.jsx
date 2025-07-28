@@ -1,4 +1,6 @@
 import "./style.css"
+import Value from "../value"
+import Section from "../section"
 
 function Trip() {
     return (
@@ -11,6 +13,8 @@ function Trip() {
                 Book Your next Trip <br/>In 3 Easy Steps
             </h2>
             </div>
+            <Value/>
+            <Section/>
         </div>
 
     )

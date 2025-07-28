@@ -5,7 +5,6 @@ import HeroContent from "../../components/HeroContent"
 import Image from "../../components/Image"
 import Desc from "../../components/Desc"
 import Decore from "../../components/Decore"
-import Plane from "../../components/Plane"
 import Services from "../../components/services"
 import Head from "../../components/head"
 import Disc from "../../components/Disc"
@@ -24,11 +23,13 @@ import Card from "../../components/card"
 import Cards from "../../components/cards"
 import Cardss from "../../components/cardss"
 import Trip from "../../components/trip"
+import Value from "../../components/value"
+import Section from "../../components/section"
 
 function Home()
 {
     return (
-        <>
+        <> 
         <Nevbar/>
         <Hero/>
         <Services/>

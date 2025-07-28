@@ -1,5 +1,5 @@
 #Image {
-  width: 506px;
+  width: 400px;
   height: 550px;
   opacity: 1;
   top: 100px;
@@ -12,5 +12,18 @@
   height: 550;
   opacity: 1;
   top: 100px;
+  margin-top: 20px;
+  margin-left: -80px;
   left: 305px;
 }
+
+/* .Plane{
+  width: 100px;
+  height: 100px;
+
+}
+
+.Plane img {
+  width: 50px;
+  height: 50px;
+} */

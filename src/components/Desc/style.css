@@ -1,5 +1,5 @@
 #Desc {
-  width: 550px;
+  width: 650px;
   height: 490px;
   opacity: 1;
   top: 217px;
@@ -54,9 +54,8 @@
 }
 
 .CTA {
-  width: 409;
-  height: 60;
-  angle: 0 deg;
+  width: 300px;
+  height: 50px;
   opacity: 1;
   top: 692px;
   left: 148px;
@@ -66,7 +65,7 @@
 
 .cta-button {
   width: 80px;
-  height: 60;
+  height: 20px;
   opacity: 1;
   top: 692px;
   left: 148px;
@@ -78,33 +77,24 @@
   background-color: rgb(195, 154, 6);
 }
 
-.play-demo {
-  width: 165;
-  height: 52;
+.play-demo{
+  width: 140px;
+  height: 40px;
+  display: flex;
+
+}
+
+.play-demo img{
+  width: 80px;
+  height: 80px;
+  margin-top: -10px;
   opacity: 1;
   top: 696px;
   left: 362px;
-  margin-bottom: 20px;
-}
-
-.play-demo-btn {
-  width: 1px;
-  height: 35px;
-  opacity: 1;
-  top: 696px;
-  left: 362px;
-  border-radius: 20px;
-  background-color: #DF6951;
-}
-
-.play-icon {
-  font-size: 0.8em;
-  color: white;
-  margin-left: -2px;    
 }
 
 .btn-text {
   color: #5E6282;
   font-size: 0.7em;
-  margin-left: 2.2em;
+  margin-top: 10px;
 }

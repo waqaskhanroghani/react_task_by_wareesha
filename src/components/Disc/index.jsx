@@ -7,8 +7,7 @@ import "./style.css"
 
 function Disc() {
     return (
-        <div className="disc">
-            
+        <div className="disc"> 
             <Category/>
             <Active/>
             <Categoryy/>

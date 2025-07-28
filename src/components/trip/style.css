@@ -1,5 +1,5 @@
 .Trip {
-    width: 1100px;
+    width: 850px;
     height: 500px;
     width: 1114;
     height: 492;
@@ -7,14 +7,12 @@
     top: 2417px;
     left: 186px;
     border: 1px solid #84829A;
-    margin-left: 150px;
+    margin-left: 250px;
 }
 
 .text{
     width: 300px;
     height: 300px;
     margin-left: -350px;
-}
-p{
-    /* margin-left: 30px; */
+    
 }

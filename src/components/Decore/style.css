@@ -1,8 +1,15 @@
 .Decore {
-  width: 166;
-  height: 872;
+  width: 100px;
+  height: 100px;
   opacity: 1;
   top: -149px;
   left: 736px;
-  background: #FFF1DA;
+}
+
+.Decore img{
+  width: 450px;
+  height: 420px;
+  margin-left: 650px;
+  margin-top: 5px;
+  
 }

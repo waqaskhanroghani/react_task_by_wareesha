@@ -1,0 +1,19 @@
+.Section {
+    width: 280px;
+    height: 280px;
+    opacity: 1;
+    top: 2620px;
+    left: 186px;
+    margin-top: -360px;
+    margin-left: 450px;
+    background-color: aquamarine;
+
+}
+
+.small{
+    width: 200px;
+    height: 100px;
+    background-color: brown;
+    border-radius: 10px;
+    margin-left: 180px;
+}
