@@ -1,10 +1,51 @@
 .Value {
     width: 300px;
-    height: 300px;
+    height: 270px;
     opacity: 1;
     top: 2620px;
     left: 186px;
-    margin-top: -180px;
-    background-color: aquamarine;
-
+    margin-top: 15px;
 }
+
+.v{
+    width: 300px;
+    height: 70px;
+}
+
+.vs{
+    width: 300px;
+    height: 70px;
+    margin-top: 30px;
+}
+
+.vss{
+    width: 300px;
+    height: 70px;
+    margin-top: 30px;
+}
+
+p{
+    font-size: 15px;
+    color: #5E6282;
+    font-family: Poppins;
+    font-weight: 400;
+    line-height: 15px;
+    margin-top: -1px;
+    margin-left: 5px;
+}
+
+.vpart{
+    margin-left: 50px;
+    margin-top: -60px;
+}
+
+.vparts{
+    margin-left: 50px;
+    margin-top: -60px;
+}
+
+.vpartss{
+    margin-left: 50px;
+    margin-top: -60px;
+}
+

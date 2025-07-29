@@ -25,6 +25,7 @@ import Cardss from "../../components/cardss"
 import Trip from "../../components/trip"
 import Value from "../../components/value"
 import Section from "../../components/section"
+import Small from "../../components/small"
 
 function Home()
 {

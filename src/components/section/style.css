@@ -1,19 +1,49 @@
 .Section {
-    width: 280px;
+    width: 260px;
     height: 280px;
     opacity: 1;
     top: 2620px;
     left: 186px;
     margin-top: -360px;
     margin-left: 450px;
-    background-color: aquamarine;
-
+    border-radius: 20px;
 }
 
-.small{
-    width: 200px;
-    height: 100px;
-    background-color: brown;
-    border-radius: 10px;
-    margin-left: 180px;
+.Section img {
+    width: 220px;
+    height: 110px;
+    margin-left: 20px;
+    margin-top: 20px;
 }
+
+h11{
+    color: black;
+    font-weight: 500;
+    margin-left: 15px;
+}
+
+h12{
+    font-size: 14px;
+    color: grey;
+    margin-left: 15px;
+    font-weight: 500;
+}
+
+.opt{
+    width: 150px;
+    height: 40px;
+    margin-top: -70px;
+    display: flex;
+}
+
+.opt img{
+    width: 25px;
+    height: 25px;
+    margin-top: 10px;
+}
+
+img.building {
+    width: 15px;
+    height: 15px;
+}
+

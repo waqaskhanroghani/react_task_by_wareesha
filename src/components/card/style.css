@@ -24,6 +24,8 @@ h7 {
     font-size: 13px;
     margin-top: 45px;
     margin-left: 10px;
+    color:#5E6282;
+;
 }
 
 h8 {
@@ -33,5 +35,6 @@ h8 {
     margin-top: 15px;
     margin-left: -100px;
     letter-spacing: 0%;
+    color:#5E6282;
 
 }

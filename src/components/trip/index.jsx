@@ -5,14 +5,13 @@ import Section from "../section"
 function Trip() {
     return (
         <div className="Trip">
-            <div className="text">
-            <h5>
+            <h9>
                 Easy and Fast
-            </h5>
-            <h2>
+            </h9>
+            <br/>
+            <h10>
                 Book Your next Trip <br/>In 3 Easy Steps
-            </h2>
-            </div>
+            </h10>
             <Value/>
             <Section/>
         </div>
