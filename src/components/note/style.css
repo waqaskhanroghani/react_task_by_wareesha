@@ -1,0 +1,25 @@
+.note{
+    width: 600px;
+    height: 330px;
+    margin-left: 500px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.under{
+    width: 350px;
+    height: 200px;
+    border: 2px solid #F7F7F7;
+    border-radius: 10px;
+    margin-left: 130px;
+    margin-right: 100px;
+    margin-top: 20px;
+}
+
+img.icon{
+   width: 10px;
+   height: 50px;
+   margin-bottom: 140px;
+
+}
+

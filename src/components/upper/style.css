@@ -1,0 +1,22 @@
+.upper{
+    width: 380px;
+    height: 250px;
+    margin-top: -128px;
+    margin-left: -132px;
+}
+
+.upper img{
+    width: 40px;
+    height: 40px;
+    margin-top: 10px;
+}
+
+.main{
+    width: 340px;
+    height: 200px;
+    border-radius: 10px;
+    margin-left: 41px;
+    margin-top: -14px;
+    border: 2px solid #F7F7F7;
+}
+

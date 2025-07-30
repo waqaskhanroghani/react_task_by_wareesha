@@ -26,6 +26,9 @@ import Trip from "../../components/trip"
 import Value from "../../components/value"
 import Section from "../../components/section"
 import Small from "../../components/small"
+import Testimonal from "../../components/testi"
+import Note from "../../components/note"
+import Upper from "../../components/upper"
 
 function Home()
 {
@@ -36,6 +39,7 @@ function Home()
         <Services/>
         <Destination/>
         <Trip/>
+        <Testimonal/>
         </>
     )
 }
