@@ -30,6 +30,7 @@ import Testimonal from "../../components/testi"
 import Note from "../../components/note"
 import Upper from "../../components/upper"
 import Logos from "../../components/logos"
+import Subscribe from "../../components/subscribe"
 
 function Home()
 {
@@ -42,6 +43,7 @@ function Home()
         <Trip/>
         <Testimonal/>
         <Logos/>
+        <Subscribe/>
         </>
     )
 }

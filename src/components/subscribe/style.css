@@ -1,0 +1,33 @@
+.subscribe {
+    width: 1100px;
+    height: 450px;
+    margin-left: 100px;
+}
+
+.align {
+    width: 980px;
+    height: 370px;
+    margin-top: 10px;
+}
+
+.inalign{
+    width: 920px;
+    height: 370px;
+    margin-left: 60px;
+    background-color: palegoldenrod;
+
+}
+
+img.sign {
+    width: 100px;
+    height: 100px;
+    margin-left: 940px;
+    margin-top: -30px;
+}
+
+img.pic{
+    width: 920px;
+    height: 370px;
+    margin-left: 60px;
+}
+
