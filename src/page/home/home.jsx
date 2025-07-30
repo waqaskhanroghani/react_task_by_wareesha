@@ -29,6 +29,7 @@ import Small from "../../components/small"
 import Testimonal from "../../components/testi"
 import Note from "../../components/note"
 import Upper from "../../components/upper"
+import Logos from "../../components/logos"
 
 function Home()
 {
@@ -40,6 +41,7 @@ function Home()
         <Destination/>
         <Trip/>
         <Testimonal/>
+        <Logos/>
         </>
     )
 }
