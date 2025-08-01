@@ -1,0 +1,94 @@
+.foot {
+    width: 1000px;
+    height: 300px;
+    margin-top: 50px;
+    margin-left: 190px;
+}
+
+.footer {
+    width: 1000px;
+    height: 300px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+h15 {
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.foot1 {
+    width: 220px;
+    height: 150px;
+}
+
+.foot2 {
+    width: 400px;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.foot3 {
+    width: 220px;
+    height: 150px;
+}
+
+.a {
+    width: 100px;
+    height: 150px;
+}
+
+.as {
+    width: 100px;
+    height: 150px;
+}
+
+.aaa {
+    width: 100px;
+    height: 150px;
+}
+
+h14 {
+    font-weight: 750;
+    color: black;
+}
+
+.up {
+    width: 120px;
+    height: 40px;
+    display: flex;
+}
+
+.down {
+    width: 150px;
+    height: 100px;
+    margin-top: 20px;
+}
+
+.butons {
+    display: flex;
+    justify-content: space-between;
+}
+
+img.google {
+    width: 70px;
+    height: 28px;
+    margin-top: 10px;
+}
+
+img.play {
+    width: 70px;
+    height: 28px;
+    margin-top: 10px;
+}
+
+.link {
+    margin-left: 350px;
+    margin-top: -80px;
+}

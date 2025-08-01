@@ -5,10 +5,12 @@
     top: 1100px;
     left: 154px;
     border: 1px;
+    border-radius: 20px;
     border-top-left-radius: 18px;
     border-top-right-radius: 5px;
     border-bottom-right-radius: 10px;
     border-bottom-left-radius: 5px;
+    box-shadow: 5px 15px 18px rgb(242, 241, 241);
 }
 
 .groups {

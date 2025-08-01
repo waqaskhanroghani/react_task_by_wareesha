@@ -31,6 +31,7 @@ import Note from "../../components/note"
 import Upper from "../../components/upper"
 import Logos from "../../components/logos"
 import Subscribe from "../../components/subscribe"
+import Footer from "../../components/footer"
 
 function Home()
 {
@@ -44,6 +45,7 @@ function Home()
         <Testimonal/>
         <Logos/>
         <Subscribe/>
+        <Footer/>
         </>
     )
 }

@@ -10,24 +10,110 @@
     margin-top: 10px;
 }
 
-.inalign{
+.inalign {
     width: 920px;
     height: 370px;
     margin-left: 60px;
-    background-color: palegoldenrod;
-
 }
 
 img.sign {
     width: 100px;
     height: 100px;
     margin-left: 940px;
-    margin-top: -30px;
+    margin-top: -60px;
 }
 
-img.pic{
-    width: 920px;
+img.pic {
+    width: 860px;
     height: 370px;
     margin-left: 60px;
 }
 
+.round {
+    width: 920px;
+    height: 370px;
+    margin-top: -380px;
+}
+
+img.swing {
+    width: 350px;
+    height: 270px;
+    margin-bottom: -15px;
+    margin-left: 30px;
+}
+
+img.swings {
+    margin-left: 275px;
+    margin-top: 5px;
+}
+
+.blue {
+    width: 50px;
+    height: 50px;
+    margin-left: 888px;
+    margin-top: -378px;
+}
+
+.blue img {
+    width: 50px;
+    height: 50px;
+
+}
+
+.text {
+    width: 700px;
+    height: 150px;
+    margin-left: 150px;
+    margin-top: 30px;
+    display: flex;
+}
+
+h13 {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 54px;
+    text-align: center;
+    color: #5E6282;
+
+}
+
+.forms {
+    width: 400px;
+    height: 70px;
+    margin-top: 30px;
+    margin-left: 300px;
+    display: flex;
+}
+
+#email {
+    width: 240px;
+    height: 40px;
+    border: 1px solid white;
+    background: #FFFFFF;
+    border-radius: 10px;
+}
+
+img.icon{
+    width: 20px;
+    height: 20px;
+    margin-top: 10px;
+}
+
+.email-label{
+    display: flex;
+}
+
+.buton {
+    width: 110px;
+    height: 45px;
+    top: 4108px;
+    left: 832px;
+    border-radius: 10px;
+    border-color: #FF7D68;
+    color: white;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 100%;
+    text-align: center;
+    background: linear-gradient(180deg, #FF946D 0%, #FF7D68 100%);
+}
