@@ -9,7 +9,7 @@ function Desc() {
             <p>Built Wicket longer admire do barton vanity itself do in it.<br /> Preferred to
                 sportsmen it engrossed listening. Park gate <br />sell they west hard for the.</p>
         <div className="CTA">
-            <a href="#" className="cta-button">Find out more</a>
+            <a href="#" className="cta-button"onClick={() => alert('Move to the next page to find more about it.')}>Find out more</a>
             <a href="#" className="play-demo">
                 <img src={img}/>
                 <span className="btn-text">PlayDemo</span>
