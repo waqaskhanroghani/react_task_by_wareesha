@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Online Café</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to Aroma Café</h1>
+    <nav>
+      <span id="cart-count">🛒 Cart (0)</span>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu">
+      <h2>Our Menu</h2>
+      <div class="menu-items" id="menu-container">
+        <!-- Menu items will be populated by JavaScript -->
+      </div>
+    </section>
+    <section class="cart">
+      <button onclick="checkout()">Checkout</button>
+    </section>
+  </main>
+  
+  <script src="script.js"></script>
+</body>
+</html>

@@ -25,12 +25,12 @@ function Subscribe() {
                         <div className="forms">
                             <form class="email-form">
                                 <label for="email" class="email-label">
-                                <img src={imAge} alt="Email Icon" className="icon"></img>
-                                <input type="email" id="email" placeholder="Your email" >
-                                </input>
+                                    <img src={imAge} alt="Email Icon" className="icon"></img>
+                                    <input type="email" id="email" placeholder="Your email" >
+                                    </input>
                                 </label>
                             </form>
-                            <button className="buton">Subscribe
+                            <button id="buton" type="submit" onClick={() => alert('Thank you for subscribing!')}>Subscribe
                             </button>
                         </div>
                     </div>
